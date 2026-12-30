@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/brand/cowmata-logo.png" width="280" alt="COWMATA">
+  <a href="https://www.cowmata.com/">
+    <img src="assets/brand/company-logo.svg" height="48" alt="YuanShangYuan"><img src="assets/brand/cowmata-pro.svg" height="48" alt="COWMATA Pro">
+  </a>
 </p>
 
 <h1 align="center">CowTail</h1>
@@ -9,7 +11,7 @@
 <p align="center">
   <a href="README.md"><b>English</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/zxq309/COWMATA-Pro"><b>COWMATA Pro</b></a>
+  <a href="https://www.cowmata.com/"><b>COWMATA Pro</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/jiaosir-cow/cowtail/issues"><b>Questions</b></a>
 </p>
@@ -21,7 +23,7 @@
   <img alt="sampling" src="https://img.shields.io/badge/sampling-50%20Hz-555555">
 </p>
 
-Labelled dataset created with the [COWMATA Pro](https://github.com/zxq309/COWMATA-Pro) annotation tool.
+Labelled dataset created with the [COWMATA Pro](https://www.cowmata.com/) annotation tool.
 
 ## Data
 

@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "algorithm": "sha256",
-  "file_count": 16,
+  "file_count": 18,
   "files": {
     ".gitignore": {
       "size_bytes": 91,
@@ -24,12 +24,16 @@
       "sha256": "1321faf01c8950fc17564e27d05b40ac9355f892ec44ddfc81734e619dd1888b"
     },
     "README.md": {
-      "size_bytes": 2794,
-      "sha256": "c303c2efc26cf79977ff58e6e72805c5a457d336f605dad022713bc71f88feeb"
+      "size_bytes": 2891,
+      "sha256": "b4e31753ab24e4eadd430e4955b572cede876038a469e44fb3453d8067142451"
     },
     "assets/README.md": {
       "size_bytes": 549,
       "sha256": "5ed7999cb40de9662e92f4a81a63187eaeb065626d6fa1897f95a66e2c01d65b"
+    },
+    "assets/brand/company-logo.svg": {
+      "size_bytes": 538,
+      "sha256": "de0ffc69a624a6c608e78588fd1cc56da26a95572d5c22017cca998421bb7b73"
     },
     "assets/brand/cowmata-logo.png": {
       "size_bytes": 21529,
@@ -38,6 +42,10 @@
     "assets/brand/cowmata-logo.svg": {
       "size_bytes": 3394,
       "sha256": "0ca41bed0b571f123efe86f56b01450db3e4ef6e169657ab3d10449754345a67"
+    },
+    "assets/brand/cowmata-pro.svg": {
+      "size_bytes": 5565,
+      "sha256": "59125fc2b17be4d8604f2a47e0fd7334dddd7e806fee4d26d9a6c09636f5da95"
     },
     "code/load_example.py": {
       "size_bytes": 687,
