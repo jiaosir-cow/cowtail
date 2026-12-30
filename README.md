@@ -21,9 +21,7 @@
   <img alt="sampling" src="https://img.shields.io/badge/sampling-50%20Hz-555555">
 </p>
 
-This is the public data repository released with [COWMATA Pro](https://github.com/zxq309/COWMATA-Pro).
-
-**Yang, Zhanhai · Jiao, Tengyu · Zhang, Jianqi · Zhang, Xiangqing · Zhang, Yalong · Jiang, Qinglin · Zhang, Yihui**
+Labelled dataset created with the [COWMATA Pro](https://github.com/zxq309/COWMATA-Pro) annotation tool.
 
 ## Data
 
@@ -53,8 +51,7 @@ x = np.load("walking/windows.npy")   # (681, 3, 256)
 ```bibtex
 @dataset{cowtail_2026,
   title  = {CowTail: Tail-Root Acceleration Windows by Cattle Behaviour},
-  author = {Yang, Zhanhai and Jiao, Tengyu and Zhang, Jianqi and Zhang, Xiangqing and
-            Zhang, Yalong and Jiang, Qinglin and Zhang, Yihui},
+  author = {Jiao, Tengyu and Zhang, Xiangqing and Zhang, Jianqi and Zhang, Yalong},
   year   = {2026},
   url    = {https://github.com/jiaosir-cow/cowtail},
   note   = {Data licence: CC BY 4.0; code licence: MIT}
@@ -67,12 +64,14 @@ The same record is in [`CITATION.cff`](CITATION.cff).
 
 Data: [CC BY 4.0](LICENSE). Code: [MIT](LICENSE-CODE). The COWMATA name and the files in [`assets/brand/`](assets/brand/) stay company brand assets. See [`NOTICE`](NOTICE).
 
-## Acknowledgement
+## Ethics approval
 
-Approved by the Ethics Committee of the Experimental Farm of Yangzhou University. External tail-root mounting only. Labels name observable states.
+All procedures in this study were approved by the Ethics Committee of Yangzhou University's Gaoyou Experimental Farm and carried out in accordance with that approval.
+
+## Acknowledgements
+
+The authors thank the veterinary graduate students at the Experimental Farm of Yangzhou University for participating in the behaviour annotation and for caring for the cattle.
 
 ## Contact
 
 Xiangqing Zhang (corresponding author) — jiaosirty@stu.yau.edu.cn
-
-Questions: open a GitHub issue.

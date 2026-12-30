@@ -8,8 +8,8 @@
       "sha256": "ee9df28111a54d4b68a02f3ea05a13fdad1af296466b99558a42543add4cc1ee"
     },
     "CITATION.cff": {
-      "size_bytes": 1192,
-      "sha256": "94ccc2ce64f6db6de82490c00ef69cb4fbdd354813f7678a2f47a2b1c9679141"
+      "size_bytes": 1010,
+      "sha256": "98a6584143f8f78d87c107d93b72a92fe2fd320b064b80b94fd08de92a5142f4"
     },
     "LICENSE": {
       "size_bytes": 1121,
@@ -24,8 +24,8 @@
       "sha256": "1321faf01c8950fc17564e27d05b40ac9355f892ec44ddfc81734e619dd1888b"
     },
     "README.md": {
-      "size_bytes": 2875,
-      "sha256": "8525a19af0bc5b08b668ccb18afec9c65892dcd53f4d1521061d2b8709cead71"
+      "size_bytes": 2794,
+      "sha256": "c303c2efc26cf79977ff58e6e72805c5a457d336f605dad022713bc71f88feeb"
     },
     "assets/README.md": {
       "size_bytes": 549,
